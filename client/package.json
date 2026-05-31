@@ -1,0 +1,20 @@
+{
+  "name": "sebar-client",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sebar mobile travel app frontend built with React and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.16.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.1"
+  }
+}

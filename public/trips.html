@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sebar - Trip Page</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <nav>
+      <a href="/home.html">Home</a>
+      <a href="/direct-message.html">Direct Message</a>
+      <button id="logoutButton" class="secondary">Logout</button>
+    </nav>
+    <h1>Trip Page</h1>
+    <div id="tripError"></div>
+    <form id="tripForm">
+      <div class="form-group">
+        <label for="title">Judul Perjalanan</label>
+        <input type="text" id="title" required />
+      </div>
+      <div class="form-group">
+        <label for="notes">Catatan</label>
+        <textarea id="notes" rows="4"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="startDate">Tanggal Mulai</label>
+        <input type="date" id="startDate" />
+      </div>
+      <div class="form-group">
+        <label for="endDate">Tanggal Selesai</label>
+        <input type="date" id="endDate" />
+      </div>
+      <button type="submit">Simpan Trip</button>
+    </form>
+    <div class="trip-list" id="tripList"></div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

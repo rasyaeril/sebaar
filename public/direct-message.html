@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sebar - Direct Message</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <nav>
+      <a href="/home.html">Home</a>
+      <a href="/trips.html">Trip Page</a>
+      <button id="logoutButton" class="secondary">Logout</button>
+    </nav>
+    <h1>Direct Message</h1>
+    <p>Masukkan ID teman untuk memulai chat.</p>
+    <div class="form-group">
+      <label for="friendId">ID Teman</label>
+      <input type="number" id="friendId" placeholder="Contoh: 2" />
+    </div>
+    <div class="form-group">
+      <label for="messageText">Pesan</label>
+      <textarea id="messageText" rows="4"></textarea>
+    </div>
+    <button id="sendMessageButton">Kirim Pesan</button>
+    <button id="refreshChatButton" class="secondary" style="margin-top:12px;">Segarkan Chat</button>
+    <div id="chatError"></div>
+    <div class="chat-box" id="chatBox"></div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
